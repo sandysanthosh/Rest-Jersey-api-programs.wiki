@@ -20,8 +20,7 @@ update
 create
 
 referenece link:
-https://www.javatpoint.com/jax-rs-annotations-example
-
+c
 localhost link:
 http://localhost:8080/Restwebservice/rest/hello?id=100
 
@@ -90,3 +89,53 @@ web.xml:
 </web-app>   
 
 `
+
+
+rest:
+
+six contains:
+unifrom interface
+stateless
+client-server
+cacheable
+layered system
+code on demand
+
+
+http verbs:
+
+GET
+PUT
+POST 
+DELETE
+
+HTTP response:
+
+200 ok
+201 created
+202 accepted
+400 bad request
+502 bad gateway
+
+wsdl:
+web service description language
+
+types->string
+message
+porttye
+byinding
+
+
+three rules:
+
+service provider
+service requestor
+service registry
+
+service transport:
+
+http 
+ftp
+smtp
+beep
+
